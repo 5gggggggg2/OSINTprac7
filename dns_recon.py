@@ -1,6 +1,6 @@
 import dns.resolver
 
-DOMAIN = "cornell.edu"  # вынесено в начало — требование чек-листа
+DOMAIN = "cornell.edu"
 
 def query(record_type):
     try:
